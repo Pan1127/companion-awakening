@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "think_threshold": 0.35,
+  "speak_threshold": 0.72,
+  "recent_message_limit": 16,
+  "memory_limit": 8,
+  "minimum_wake_minutes": 5,
+  "maximum_wake_minutes": 180
+}
+

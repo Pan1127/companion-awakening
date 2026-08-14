@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "companion-awakening"
+version = "0.1.0"
+description = "A memory-aware autonomous awakening framework for AI companions"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Pan1127" }]
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["companion_awakening*"]
+
